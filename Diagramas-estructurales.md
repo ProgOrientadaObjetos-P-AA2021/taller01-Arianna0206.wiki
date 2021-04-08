@@ -18,3 +18,5 @@
 ![imagen6](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2021/taller01-Arianna0206/main/fullsizeoutput_102.jpeg)
 > Diagrama UML auxiliar que permite definir estereótipos personalizados, valores etiquetados y restricciones como un mecanismo de extensión ligero al estándar UML. Los perfiles permiten adaptar el adaptar el meta modelo UML para diferentes plataformas o dominios.
 # Diagrama de estructura compuesta
+![imagen7](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2021/taller01-Arianna0206/main/fullsizeoutput_103.jpeg)
+> Muestra la estructura interna (incluidas las partes y los conectores) de un clasificador estructurado.
