@@ -3,4 +3,7 @@
 ![imagen1](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2021/taller01-Arianna0206/main/fullsizeoutput_fd.jpeg)
 > Muestran la estructura del sistema, subsisten o componente utilizado clases con su características, restricciones y relaciones: asociaciones, generalizaciones, dependencias, etc.
 # Diagrama de componentes
+![imagen2](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2021/taller01-Arianna0206/main/fullsizeoutput_fe.jpeg)
+> Este tipo de diagramas se utiliza para el desarrollo basado en componentes (CDB), para describir sistemas con arquitectura orientada a servicios (SOA).
+# Diagrama de despliegue 
 
