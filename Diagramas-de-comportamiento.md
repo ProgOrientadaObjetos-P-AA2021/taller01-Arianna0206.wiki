@@ -8,4 +8,3 @@
 # Diagrama de máquina de estados
 ![imagen2](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2021/taller01-Arianna0206/main/fullsizeoutput_106.jpeg)
 > Se utiliza para modelar el comportamiento discreto a través de transiciones de estados finitos.
-# Diagramas de interacción
