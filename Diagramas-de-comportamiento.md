@@ -6,3 +6,6 @@
 ![imagen2](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2021/taller01-Arianna0206/main/fullsizeoutput_105.jpeg)
 > Describe un conjunto de acciones (casos de uso) que algunos sistemas o sistemas (sujetos) deben o pueden realizar en colaboración con uno o mas usuarios externos del sistema (actores) para proporcionar algunos resultados observables.
 # Diagrama de máquina de estados
+![imagen2](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2021/taller01-Arianna0206/main/fullsizeoutput_106.jpeg)
+> Se utiliza para modelar el comportamiento discreto a través de transiciones de estados finitos.
+# Diagramas de interacción
