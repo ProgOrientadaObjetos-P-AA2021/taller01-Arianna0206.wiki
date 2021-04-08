@@ -4,4 +4,7 @@
 ![imagen2](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2021/taller01-Arianna0206/main/fullsizeoutput_109.jpeg)
 > Es el tipo más común de diarreas de interacción y se centra en el intercambio de mensajes entre líneas de vida (objetos).
 # Diagrama de comunicación
+![imagen2](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2021/taller01-Arianna0206/main/fullsizeoutput_10a.jpeg)
+> Se enfoca en la interacción entre líneas de vida donde la arquitectura de la estructura interna y cómo esto se corresponde con el paso del mensaje es fundamental. La secuencia de mensajes se da a través de un numeración.
+# Diagrama de tiempos
 
