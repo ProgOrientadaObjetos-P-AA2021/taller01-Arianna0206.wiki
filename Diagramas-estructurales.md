@@ -15,3 +15,6 @@
 ![imagen5](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2021/taller01-Arianna0206/main/fullsizeoutput_101.jpeg)
 > Muestra los paquetes y las relaciones entre los paquetes.
 # Diagrama de perfiles
+![imagen6](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2021/taller01-Arianna0206/main/fullsizeoutput_102.jpeg)
+> Diagrama UML auxiliar que permite definir estereótipos personalizados, valores etiquetados y restricciones como un mecanismo de extensión ligero al estándar UML. Los perfiles permiten adaptar el adaptar el meta modelo UML para diferentes plataformas o dominios.
+# Diagrama de estructura compuesta
