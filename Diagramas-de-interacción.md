@@ -10,4 +10,6 @@
 ![imagen3](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2021/taller01-Arianna0206/main/fullsizeoutput_10b.jpeg)
 > Se centran en las condiciones que cambian dentro y entre las líneas de vida a lo largo de un eje de tiempo lineal.
 # Diagrama global de interacciones
+![imagen4](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2021/taller01-Arianna0206/main/fullsizeoutput_10c.jpeg)
+> Brindan una descripción general del flujo de control donde los nodos del flujo son interacciones o usos de interacción.
 
