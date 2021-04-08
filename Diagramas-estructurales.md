@@ -6,4 +6,7 @@
 ![imagen2](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2021/taller01-Arianna0206/main/fullsizeoutput_fe.jpeg)
 > Este tipo de diagramas se utiliza para el desarrollo basado en componentes (CDB), para describir sistemas con arquitectura orientada a servicios (SOA).
 # Diagrama de despliegue 
+![imagen3](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2021/taller01-Arianna0206/main/fullsizeoutput_ff.jpeg)
+> Muestra la arquitectura del sistema como despliegue (distribución) de artefactos de software.
+# Diagrama de objetos
 
