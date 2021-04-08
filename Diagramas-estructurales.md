@@ -14,3 +14,4 @@
 # Diagrama de paquetes 
 ![imagen5](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2021/taller01-Arianna0206/main/fullsizeoutput_101.jpeg)
 > Muestra los paquetes y las relaciones entre los paquetes.
+# Diagrama de perfiles
