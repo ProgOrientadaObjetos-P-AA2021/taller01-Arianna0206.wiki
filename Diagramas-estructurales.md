@@ -12,4 +12,5 @@
 ![imagen4](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2021/taller01-Arianna0206/main/fullsizeoutput_100.jpeg)
 > Un gráfica de instancias, incluyendo objetos y valores de datos. Un diagrama de objeto estático es una instancia de un diagrama de clase; muestra una instantánea del estado detallado de un sistema en un punto en el tiempo.
 # Diagrama de paquetes 
-
+![imagen5](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2021/taller01-Arianna0206/main/fullsizeoutput_101.jpeg)
+> Muestra los paquetes y las relaciones entre los paquetes.
