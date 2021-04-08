@@ -1,0 +1,1 @@
+* ¿Qué es UML? ¿Qué diagramas componen UML?. (s.f). Recuperado el 19 de julio del 2020, de https://diagramasuml.com/blog/
